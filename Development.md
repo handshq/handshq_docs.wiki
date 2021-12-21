@@ -1,1 +1,2 @@
 - Run a [Middleman](https://middlemanapp.com/) server to preview the docs locally with `bundle exec middleman server`
+- Middleman will provide you with url
